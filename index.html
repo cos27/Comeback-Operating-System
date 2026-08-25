@@ -3,27 +3,1065 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Comeback Operating System</title>
+    <title>Comeback Operating System™ (COS) | AI-Powered Career Comeback Partner for Women</title>
+    <meta name="description" content="Empowering women to Restart, Rebuild & Rise after a career break. Get practical career strategy, AI readiness, resume support, and personalized guidance with COS.">
+    <meta name="keywords" content="Career comeback for women, Career restart after career break, Women returning to work, Return to work after career break, AI career guidance, Resume help after career break, LinkedIn optimization, Interview preparation after career break">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Comeback Operating System™ (COS)">
+    <meta property="og:description" content="Your career break doesn't define your career. Your comeback does. AI-powered career strategy and guidance for women.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://comebackoperatingsystem.com">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background-color: #101828;
-            color: #ffffff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
+        :root {
+            --primary-purple: #3A1054;
+            --deep-purple: #230834;
+            --accent-blue: #2A5C91;
+            --accent-gold: #D4AF37;
+            --soft-gold: #F3E5AB;
+            --bg-light: #FAFAFC;
+            --card-bg: #FFFFFF;
+            --text-dark: #1E1724;
+            --text-muted: #5C5464;
+            --border-color: #E6E1EA;
+            --font-heading: 'Playfair Display', Georgia, serif;
+            --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            --shadow-sm: 0 2px 8px rgba(58, 16, 84, 0.04);
+            --shadow-md: 0 8px 24px rgba(58, 16, 84, 0.08);
+            --shadow-lg: 0 16px 32px rgba(58, 16, 84, 0.12);
         }
-        h1 { font-size: 2.5rem; margin-bottom: 1rem; }
-        p { font-size: 1.2rem; color: #99a1af; }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography Scaffolding */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            color: var(--deep-purple);
+            line-height: 1.25;
+        }
+
+        p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.25s ease;
+        }
+
+        /* Layout Helpers */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-padding {
+            padding: 96px 0;
+        }
+
+        .text-center { text-align: center; }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background-color: rgba(212, 175, 55, 0.15);
+            color: var(--primary-purple);
+            border: 1px solid var(--accent-gold);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-purple);
+            color: #FFFFFF;
+            border: 1px solid var(--primary-purple);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--deep-purple);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-purple);
+            border: 1px solid var(--primary-purple);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(58, 16, 84, 0.05);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #FFFFFF;
+            border: 1px solid #25D366;
+            gap: 8px;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1DA851;
+            transform: translateY(-2px);
+        }
+
+        /* Header & Navigation */
+        .header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-color);
+            padding: 16px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary-purple);
+            letter-spacing: -0.5px;
+        }
+
+        .brand-logo span {
+            color: var(--accent-gold);
+            font-size: 0.9rem;
+            vertical-align: super;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-purple);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 2px;
+            background-color: var(--primary-purple);
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 80px 0 100px;
+            background: linear-gradient(135deg, rgba(58, 16, 84, 0.03) 0%, rgba(42, 92, 145, 0.05) 100%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            color: var(--deep-purple);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            margin-bottom: 32px;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image-container {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hero-image-container img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Problem Section */
+        .problem-section {
+            background-color: #FFFFFF;
+        }
+
+        .questions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin: 48px 0;
+        }
+
+        .question-card {
+            background-color: var(--bg-light);
+            padding: 24px;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent-blue);
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        /* COS Method Framework */
+        .method-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 48px;
+        }
+
+        .method-card {
+            background-color: var(--card-bg);
+            padding: 32px 24px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+
+        .method-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent-gold);
+        }
+
+        .method-step {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .method-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            color: var(--primary-purple);
+        }
+
+        .method-card p {
+            font-size: 0.95rem;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .service-card {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            color: var(--primary-purple);
+        }
+
+        .service-card p {
+            margin-bottom: 24px;
+        }
+
+        /* Flagship Program Section */
+        .flagship-section {
+            background: linear-gradient(180deg, var(--deep-purple) 0%, var(--primary-purple) 100%);
+            color: #FFFFFF;
+        }
+
+        .flagship-section h2, .flagship-section p {
+            color: #FFFFFF;
+        }
+
+        .program-duration {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            color: var(--soft-gold);
+            margin-bottom: 32px;
+        }
+
+        .program-weeks {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+            margin: 48px 0;
+        }
+
+        .week-card {
+            background-color: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 32px;
+            border-radius: 12px;
+            backdrop-filter: blur(5px);
+        }
+
+        .week-number {
+            font-size: 0.85rem;
+            color: var(--soft-gold);
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .week-card h4 {
+            color: #FFFFFF;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+
+        .week-card p {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* Founder Section */
+        .founder-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .founder-image {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+
+        .founder-image img {
+            width: 100%;
+            height: 440px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .founder-title {
+            font-weight: 600;
+            color: var(--accent-blue);
+            margin-bottom: 20px;
+        }
+
+        /* Pillars Section */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 32px;
+            margin-top: 48px;
+        }
+
+        .pillar-card {
+            background-color: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--primary-purple);
+        }
+
+        .pillar-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+        }
+
+        /* Placeholder Containers (Social Proof & Resources) */
+        .placeholder-box {
+            background-color: var(--card-bg);
+            border: 2px dashed var(--border-color);
+            padding: 48px;
+            border-radius: 16px;
+            text-align: center;
+            margin-top: 32px;
+        }
+
+        /* FAQ Accordion Style */
+        .faq-list {
+            max-width: 800px;
+            margin: 48px auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .faq-item {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .faq-item h3 {
+            font-size: 1.15rem;
+            margin-bottom: 12px;
+            color: var(--primary-purple);
+        }
+
+        /* Contact & Enquiry Form Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin-top: 48px;
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            padding: 48px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-md);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            font-size: 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-family: var(--font-body);
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-purple);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            height: 120px;
+        }
+
+        .form-response {
+            display: none;
+            padding: 16px;
+            background-color: rgba(42, 92, 145, 0.1);
+            border: 1px solid var(--accent-blue);
+            color: var(--deep-purple);
+            border-radius: 8px;
+            margin-top: 16px;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--deep-purple);
+            color: #FFFFFF;
+            padding: 64px 0 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-top: 12px;
+        }
+
+        .footer-links h4 {
+            color: #FFFFFF;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--soft-gold);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.85rem;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 900px) {
+            .hero-grid, .founder-grid, .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content h1 {
+                font-size: 2.4rem;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: #FFFFFF;
+                flex-direction: column;
+                padding: 24px;
+                border-bottom: 1px solid var(--border-color);
+                box-shadow: var(--shadow-md);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .contact-grid {
+                padding: 24px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
 <body>
-    <div>
-        <h1>Comeback Operating System</h1>
-        <p>Site under construction. Coming soon!</p>
-    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">COS<span>™</span></a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About COS</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#program">COS Returnship Program™</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="btn btn-primary" style="padding: 8px 20px;">Start Your Comeback</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">AI-Powered Career Comeback Partner</span>
+                <h1>Your Career Break Doesn't Define Your Career. Your Comeback Does.</h1>
+                <p>Helping women restart their careers with confidence, practical career strategy, and AI-powered guidance.</p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary">Start Your Comeback</a>
+                    <a href="#services" class="btn btn-secondary">Explore COS</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" alt="Confident professional woman returning to workforce" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section section-padding">
+        <div class="container text-center">
+            <span class="badge">The Reality</span>
+            <h2>A Career Break Can Change Your Confidence. It Doesn't Have to End Your Career.</h2>
+            <div class="questions-grid">
+                <div class="question-card">“Will employers value my previous experience?”</div>
+                <div class="question-card">“How do I explain my career gap?”</div>
+                <div class="question-card">“Is my resume still relevant?”</div>
+                <div class="question-card">“What should I write on LinkedIn?”</div>
+                <div class="question-card">“How do I prepare for interviews again?”</div>
+                <div class="question-card">“How do I use AI without feeling overwhelmed?”</div>
+            </div>
+            <p style="font-size: 1.2rem; font-weight: 600; color: var(--primary-purple);">COS helps you turn uncertainty into a practical comeback plan.</p>
+        </div>
+    </section>
+
+    <!-- COS Method Section -->
+    <section class="section-padding" style="background-color: var(--bg-light);" id="about">
+        <div class="container text-center">
+            <span class="badge">The Five-Step Framework</span>
+            <h2>Your Comeback Needs More Than Motivation. It Needs a System.</h2>
+            <p>Confidence + Career Strategy + AI + Professional Branding + Action</p>
+            
+            <div class="method-grid">
+                <div class="method-card">
+                    <div class="method-step">STEP 01</div>
+                    <h3>RESTART</h3>
+                    <p>Rebuild confidence, professional identity, and clarity.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-step">STEP 02</div>
+                    <h3>REPOSITION</h3>
+                    <p>Identify strengths, transferable experience, and career direction.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-step">STEP 03</div>
+                    <h3>AI-READY</h3>
+                    <p>Learn practical AI tools and approaches for today's career landscape.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-step">STEP 04</div>
+                    <h3>REBUILD</h3>
+                    <p>Strengthen resume, LinkedIn, and professional positioning.</p>
+                </div>
+                <div class="method-card">
+                    <div class="method-step">STEP 05</div>
+                    <h3>RISE</h3>
+                    <p>Prepare for job search, interviews, and the next career move.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="services">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Tailored Guidance</span>
+                <h2>Practical Support for Every Stage of Your Career Comeback</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div>
+                        <h3>Resume Review</h3>
+                        <p>Strengthen and reposition your resume after a career break to showcase value.</p>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Find the Right Support</a>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <h3>LinkedIn Optimization</h3>
+                        <p>Build a LinkedIn profile that communicates your experience, strengths, and career direction.</p>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Find the Right Support</a>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <h3>Interview Preparation</h3>
+                        <p>Prepare strategically and rebuild confidence for interviews with targeted practice.</p>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Find the Right Support</a>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <h3>AI Career Guidance</h3>
+                        <p>Learn practical ways to use AI for career planning, job search, resumes, and branding.</p>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Find the Right Support</a>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <h3>Career Strategy Sessions</h3>
+                        <p>Get personalized clarity and a practical roadmap tailored to your next career move.</p>
+                    </div>
+                    <a href="#contact" class="btn btn-secondary">Find the Right Support</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flagship Program Section -->
+    <section class="flagship-section section-padding" id="program">
+        <div class="container text-center">
+            <span class="badge" style="background-color: rgba(255,255,255,0.1); border-color: var(--soft-gold); color: var(--soft-gold);">Flagship Cohort</span>
+            <h2>COS Returnship Program™</h2>
+            <div class="program-duration">A 4-Week Career Comeback Program for Women Ready to Restart</div>
+            
+            <div class="program-weeks">
+                <div class="week-card">
+                    <div class="week-number">WEEK 1</div>
+                    <h4>RESTART WITH CONFIDENCE</h4>
+                    <p>Reconnect with your professional identity, strengths, and confidence.</p>
+                </div>
+                <div class="week-card">
+                    <div class="week-number">WEEK 2</div>
+                    <h4>AI FOR CAREER SUCCESS</h4>
+                    <p>Become more AI-ready and learn practical AI applications for your career.</p>
+                </div>
+                <div class="week-card">
+                    <div class="week-number">WEEK 3</div>
+                    <h4>BUILD YOUR PROFESSIONAL BRAND</h4>
+                    <p>Strengthen your resume, LinkedIn profile, and professional positioning.</p>
+                </div>
+                <div class="week-card">
+                    <div class="week-number">WEEK 4</div>
+                    <h4>LAUNCH YOUR COMEBACK</h4>
+                    <p>Prepare for job search, interviews, and your personalized comeback strategy.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 32px;">
+                <a href="#contact" class="btn btn-primary" style="background-color: var(--accent-gold); border-color: var(--accent-gold); color: var(--deep-purple);">Join the Waitlist</a>
+                <p style="font-size: 0.9rem; color: var(--soft-gold); margin-top: 12px;">Coming Soon</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="section-padding" style="background-color: #FFFFFF;">
+        <div class="container founder-grid">
+            <div class="founder-image">
+                <img src="https://images.unsplash.com/photo-1580894732413-a70d2a095932?auto=format&fit=crop&q=80&w=800" alt="Aanchal Soni - Founder of COS" loading="lazy">
+            </div>
+            <div>
+                <span class="badge">Empathetic Leadership</span>
+                <h2>Built From Experience. Designed for Your Comeback.</h2>
+                <h3 style="font-size: 1.3rem; font-family: var(--font-body); color: var(--primary-purple); margin-top: 8px;">Aanchal Soni</h3>
+                <div class="founder-title">Founder | AI Career Comeback Strategist</div>
+                <p style="margin-bottom: 16px;">Comeback Operating System™ (COS) was created from professional career experience combined with Aanchal's own experience of restarting a career after a significant career break.</p>
+                <p style="margin-bottom: 24px;">Rooted in empathy, practical strategy, and modern digital readiness, COS bridges the gap between professional experience and today's evolving hiring ecosystem.</p>
+                <a href="#contact" class="btn btn-secondary">Meet the Founder</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why COS Section -->
+    <section class="section-padding" style="background-color: var(--bg-light);">
+        <div class="container text-center">
+            <span class="badge">The Difference</span>
+            <h2>Why COS?</h2>
+            
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <h3>EMPATHY</h3>
+                    <p>Guidance rooted in deep professional understanding, not judgment.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>PRACTICALITY</h3>
+                    <p>Actionable strategies and tools you can actually implement immediately.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>AI-POWERED</h3>
+                    <p>Modern AI tools and techniques tailored for today's competitive workplace.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>PERSONALIZED</h3>
+                    <p>Your comeback strategy designed around your specific experience and goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="section-padding" style="background-color: #FFFFFF;">
+        <div class="container text-center">
+            <span class="badge">Community Impact</span>
+            <h2>Real Comebacks. Real Stories.</h2>
+            <div class="placeholder-box">
+                <p style="font-size: 1.1rem; color: var(--text-muted);">Client stories coming soon.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="section-padding" style="background-color: var(--bg-light);" id="resources">
+        <div class="container text-center">
+            <span class="badge">Knowledge Hub</span>
+            <h2>Career Comeback Resources</h2>
+            <p>Categories: Career Restart | AI for Careers | Resume & LinkedIn | Interview Preparation | Confidence & Clarity</p>
+            <div class="placeholder-box">
+                <p style="font-size: 1.1rem; color: var(--text-muted);">Coming soon — practical resources to help you restart, rebuild, and rise.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-padding" style="background-color: #FFFFFF;">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Clarification</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>Who is COS for?</h3>
+                    <p>COS is designed primarily for women looking to restart or rebuild their careers after a career break.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do I need to be currently job searching?</h3>
+                    <p>No. COS can support women who are exploring their options, preparing to return, or actively looking for opportunities.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is COS only about AI?</h3>
+                    <p>No. AI is one part of the COS approach. The focus is the complete career comeback — confidence, strategy, professional branding, AI readiness, and action.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is the COS Returnship Program™?</h3>
+                    <p>It is COS's flagship 4-week career comeback program designed to help women restart their careers with greater clarity, confidence, and practical direction.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I get individual support?</h3>
+                    <p>Yes. COS offers individual career services and strategy sessions tailored to your needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enquiry Form & Contact Section -->
+    <section class="section-padding" style="background-color: var(--bg-light);" id="contact">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge">Take The First Step</span>
+                <h2>Ready to Start Your Comeback?</h2>
+                <p style="max-width: 600px; margin: 12px auto 0;">You don't have to figure out your next career move alone. Tell us where you are in your journey, and let's explore the right next step.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div>
+                    <h3 style="margin-bottom: 24px;">Start Your Conversation</h3>
+                    <form id="enquiryForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" class="form-control" required placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required placeholder="you@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="whatsapp">WhatsApp Number</label>
+                            <input type="tel" id="whatsapp" class="form-control" required placeholder="Phone number with country code">
+                        </div>
+                        <div class="form-group">
+                            <label for="situation">Current Career Situation</label>
+                            <select id="situation" class="form-control" required>
+                                <option value="">Select your current status...</option>
+                                <option value="Returning after a career break">Returning after a career break</option>
+                                <option value="Planning to restart soon">Planning to restart soon</option>
+                                <option value="Currently job searching">Currently job searching</option>
+                                <option value="Looking to change careers">Looking to change careers</option>
+                                <option value="Need AI career guidance">Need AI career guidance</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="support">Area of Support Needed</label>
+                            <select id="support" class="form-control" required>
+                                <option value="">Select support needed...</option>
+                                <option value="Resume Review">Resume Review</option>
+                                <option value="LinkedIn Optimization">LinkedIn Optimization</option>
+                                <option value="Interview Preparation">Interview Preparation</option>
+                                <option value="AI Career Guidance">AI Career Guidance</option>
+                                <option value="Career Strategy Session">Career Strategy Session</option>
+                                <option value="COS Returnship Program™">COS Returnship Program™</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message / Tell us about your career comeback</label>
+                            <textarea id="message" class="form-control" placeholder="Share any relevant context..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Start My Comeback</button>
+                        <div id="formResponse" class="form-response">
+                            Thank you for reaching out to COS. Your enquiry has been received. We'll review your information and get back to you soon.
+                        </div>
+                    </form>
+                </div>
+
+                <div style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 style="margin-bottom: 16px;">Direct Outreach</h3>
+                        <p style="margin-bottom: 24px;">Prefer an instant, direct chat? Connect with our team directly via WhatsApp to discuss your options.</p>
+                        <a href="https://wa.me/?text=Hello%20COS%2C%20I%20would%20like%20to%20learn%20more%20about%20starting%20my%20career%20comeback." target="_blank" rel="noopener" class="btn btn-whatsapp" style="width: 100%;">
+                            Chat with COS on WhatsApp
+                        </a>
+                    </div>
+
+                    <div style="margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border-color);">
+                        <h4>COS Career Comeback Community</h4>
+                        <span class="badge" style="margin-top: 8px;">Coming Soon</span>
+                        <p style="font-size: 0.95rem; margin-top: 8px;">A future space for women to connect, learn, grow, and navigate their career comeback together.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Closing CTA -->
+    <section class="section-padding text-center" style="background: linear-gradient(135deg, var(--primary-purple) 0%, var(--deep-purple) 100%); color: #FFFFFF;">
+        <div class="container">
+            <h2 style="color: #FFFFFF; font-size: 2.5rem; margin-bottom: 16px;">Your Comeback Starts With One Step.</h2>
+            <p style="color: rgba(255, 255, 255, 0.8); max-width: 600px; margin: 0 auto 32px; font-size: 1.15rem;">You already have experience. You may just need the right strategy to bring it forward again.</p>
+            <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                <a href="#contact" class="btn btn-primary" style="background-color: var(--accent-gold); border-color: var(--accent-gold); color: var(--deep-purple);">Start Your Comeback</a>
+                <a href="https://wa.me/?text=Hello%20COS%2C%20I%20would%20like%20to%20learn%20more%20about%20starting%20my%20career%20comeback." target="_blank" rel="noopener" class="btn btn-whatsapp">Chat with COS on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand-logo" style="color: #FFFFFF;">COS<span style="color: var(--accent-gold);">™</span></div>
+                    <p style="font-weight: 600; color: #FFFFFF; margin-top: 8px;">Comeback Operating System™ (COS)</p>
+                    <p>Empowering Women to Restart, Rebuild & Rise — Your AI-Powered Career Comeback Partner.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#about">About COS</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#program">COS Returnship Program™</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal & Social</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2026 Comeback Operating System™. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Logic -->
+    <script>
+        // Hamburger Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close nav on click (mobile)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Form Handling
+        const enquiryForm = document.getElementById('enquiryForm');
+        const formResponse = document.getElementById('formResponse');
+
+        enquiryForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formResponse.style.display = 'block';
+            enquiryForm.reset();
+        });
+    </script>
 </body>
 </html>
